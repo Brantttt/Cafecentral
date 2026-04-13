@@ -1,0 +1,98 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #222;
+    background-color: #ffff;
+}
+
+h1, h2, h3{
+    color: #470d0dd8;
+    text-align: center;
+}
+
+p {
+    line-height: 1.5;
+    margin: 10px 0;
+    text-align: center;
+}
+.cardapio {
+    text-align: center;
+}
+.contt{
+    text-align: center;
+}
+header{
+    background-color: #470d0dd8;
+    color: #ffff;
+    padding: 20px 0;
+}
+.logo a{
+    text-decoration: none;
+    color: #ffff;
+    font-size: 24px;
+    font-weight: bold;
+}
+.logo span{
+    color: brown;
+}
+nav.menu{
+    text-align: center;
+    margin-top: 10px;
+}
+nav.menu a{
+    color:#ffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+nav.menu a:hover{
+    color: #470d0dd8;
+}
+.hero {
+    background-color: #ffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+.hero h1{
+    font-size: 36px;
+    color: #222;
+}
+
+.hero p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.btn-primario{
+    background-color: #470d0dd8;
+    color: #ffff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-secundario{
+    background-color: #ffff;
+    color: #470d0dd8;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: #470d0dd8 2px solid;
+}
+
+.btn-primario:hover, .btn-secundario:hover{
+    opacity: 0.8;
+}
+
+footer {
+    background-color: #470d0dd8;
+    color: #ffff;
+    text-align: center;
+    padding: 16px 80px;
+}
+
+footer a{
+    color: #ffff;
+    text-decoration: none;
+}
